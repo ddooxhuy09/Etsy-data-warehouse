@@ -1,0 +1,460 @@
+sales_key,product_key,customer_key,order_key,sale_date_key,ship_date_key,paid_date_key,geography_key,payment_key,transaction_id,order_id,sku,quantity_sold,item_price,item_total,discount_amount,shipping_amount,shipping_discount,order_sales_tax,conversion_date,variations,size,style,color,material,personalization,vat_paid_by_buyer,created_timestamp,updated_timestamp,data_source,batch_id
+1,8,43,235,20250131,20250205,20250131,1,2,4455851822,3582579440,NL145106422,1,54.98,54.98,32.99,5.99,0.00,0.00,2025-01-31,"Size and Style:8 in - Text White,Accessory:Rectangle Led Light,Personalization:1. A chuisle mo chroí
+2. CJ & Bondy Shay
+3. 2019 Fate & Fire In Ice, 2020 New Year & New Love, 2021 Tethered Together, 2025 Still the One…
+4.  Photos will be sent after payment.",8 in - Text White,,,,"1. A chuisle mo chroí 2. CJ & Bondy Shay 3. 2019 Fate & Fire In Ice, 2020 New Year & New Love, 2021 Tethered Together, 2025 Still the One… 4.  Photos will be sent after payment.",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+2,32,49,251,20250131,20250203,20250131,2,2,4469469337,3589101143,FT32101973,3,42.47,127.41,76.45,9.99,0.00,0.00,2025-01-31,"Size:8 x 10 inches,Style:Style 6,Personalization:Ronnie’s first Valentine’s Day - font b",8 x 10 inches,Style 6,,,Ronnie’s first Valentine’s Day - font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+3,32,201,249,20250131,20250203,20250131,3,2,4469203163,3588892225,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-31,"Size:8 x 10 inches,Style:Style 6,Personalization:Callaia’s First Valentine’s Day 2025",8 x 10 inches,Style 6,,,Callaia’s First Valentine’s Day 2025,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+4,32,87,247,20250131,20250203,20250131,4,2,4468675659,3588487243,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-31,"Size:10 x 12 inches,Style:Style 6,Personalization:Everett’s First Valentine’s Day 2025",10 x 12 inches,Style 6,,,Everett’s First Valentine’s Day 2025,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+5,32,57,246,20250131,20250203,20250131,5,2,4468643557,3588462383,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-31,"Size:8 x 10 inches,Style:Style 6,Personalization:Jett’s first Valentine’s Day 2025
+Font b",8 x 10 inches,Style 6,,,Jett’s first Valentine’s Day 2025 Font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+6,5,52,231,20250130,20250203,20250130,6,2,4467729565,3581228104,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-30,"Size:5 inches,Material:Wood,Personalization:Maggie’s Bookstore",5 inches,,,Wood,Maggie’s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+7,23,179,244,20250129,20250203,20250129,7,2,4466942739,3587142135,SN11004595,1,32.48,32.48,21.11,5.99,0.00,0.00,2025-01-29,"Style:Rainbow,Personalization:1. Miss Joy
+2. #H
+3. From: Sophia & Kael",,Rainbow,,,1. Miss Joy 2. #H 3. From: Sophia & Kael,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+8,16,82,242,20250129,20250131,20250129,8,2,4466121869,3586513549,DT13016585,1,74.98,74.98,44.99,5.99,0.00,0.00,2025-01-29,"Size:12 inches,Color + Style:White + Style 2,Personalization:Miss Cochran","12 inches,Color + Style:White + Style 2",,,,Miss Cochran,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+9,16,104,241,20250129,20250131,20250129,9,2,4466080395,3586481991,DT13016587,1,74.98,74.98,44.99,5.99,0.00,0.00,2025-01-29,"Size:12 inches,Color + Style:Brown + Style 2,Personalization:Kiddie Kove","12 inches,Color + Style:Brown + Style 2",,,,Kiddie Kove,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+10,32,47,240,20250128,20250131,20250128,10,2,4465996173,3586416287,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-28,"Size:8 x 10 inches,Style:Style 6,Personalization:Aaron&#39;s First Valentine&#39;s Day-Font B",8 x 10 inches,Style 6,,,Aaron&#39;s First Valentine&#39;s Day-Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+11,22,32,225,20250128,20250131,20250128,11,2,4465664361,3579597792,DT04009980,1,43.73,43.73,26.24,5.99,0.00,0.00,2025-01-28,"Size:8 inches,Color:Pastel,Personalization:1. Style 2
+2. Mrs. Heflin",8 inches,,Pastel,,1. Style 2 2. Mrs. Heflin,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+12,32,22,221,20250128,20250131,20250128,12,2,4464786551,3578956582,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-28,"Size:10 x 12 inches,Style:Style 6,Personalization:Owen’s first Valentine’s Day 2025",10 x 12 inches,Style 6,,,Owen’s first Valentine’s Day 2025,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+13,33,6,220,20250128,20250201,20250128,13,2,4464778435,3578950668,,1,36.99,36.99,0.00,0.00,0.00,0.00,2025-01-28,,,,,,,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+14,18,94,239,20250127,20250131,20250127,14,2,4450259336,3584668955,NL146106362,1,54.98,54.98,32.99,5.99,0.00,0.00,2025-01-27,"Size and Style:8 in - S.RythmCode,Accessory:Rectangle Led Light,Personalization:1. Forever and a Day - Benson Boone
+2.https://open.spotify.com/track/7BXyTc2ycXzXjAaGRTqnad?si=e1897593d7264a58
+3. My Beautiful Girl",8 in - S.RythmCode,,,,1. Forever and a Day - Benson Boone  2.https://open.spotify.com/track/7BXyTc2ycXzXjAaGRTqnad?si=e1897593d7264a58  3. My Beautiful Girl,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+15,32,175,216,20250127,20250131,20250127,15,2,4463787153,3578178068,FT32101971,2,42.47,84.94,50.96,7.99,0.00,0.00,2025-01-27,"Size:8 x 10 inches,Style:Style 5,Personalization:Maxwell’s first Valentine’s Day
+Font-a",8 x 10 inches,Style 5,,,Maxwell’s first Valentine’s Day Font-a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+16,5,72,238,20250127,20250131,20250127,16,2,4450141264,3584562251,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-27,"Size:4 inches,Material:Wood,Personalization:Tracy’s Library",4 inches,,,Wood,Tracy’s Library,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+17,32,232,237,20250126,20250128,20250126,17,2,4462761593,3583840147,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-26,"Size:8 x 10 inches,Style:Style 6,Personalization:Marnie’s first Valentine’ day -font B",8 x 10 inches,Style 6,,,Marnie’s first Valentine’ day -font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+18,4,218,204,20250125,20250126,20250125,18,2,4461548541,3576633592,CF163056578,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-25,"Style:Style 1,Material:Wood,Personalization:David
+-An Elegant and Honorable Man
+-From Barren Ground to Stone Institution
+-Between Fact and Fiction
+-A Quiet Resting Place
+-Under the Cover of Darkness
+-Children of the Storm
+-Food and War
+-The Summit View Cemetery
+-I am the Lord’s",,Style 1,,Wood,David -An Elegant and Honorable Man -From Barren Ground to Stone Institution -Between Fact and Fiction -A Quiet Resting Place -Under the Cover of Darkness -Children of the Storm -Food and War -The Summit View Cemetery -I am the Lord’s,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+19,32,150,236,20250125,20250126,20250125,19,2,4461428897,3582791657,FT32101971,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-25,"Size:8 x 10 inches,Style:Style 5,Personalization:Caroline’s first Valentines Day- 2025",8 x 10 inches,Style 5,,,Caroline’s first Valentines Day- 2025,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+20,32,154,197,20250125,20250126,20250125,20,2,4460913659,3576179350,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-25,"Size:8 x 10 inches,Style:Style 6,Personalization:Wolfgang’s First Valentine’s Day 
+Font A",8 x 10 inches,Style 6,,,Wolfgang’s First Valentine’s Day  Font A,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+21,21,216,196,20250125,20250126,20250125,21,2,4447561774,3576129254,DT01002641,1,47.48,47.48,56.98,9.99,0.00,0.00,2025-01-25,"Size:8 inches,Style:Style 1,Personalization:Ms. Hay",8 inches,Style 1,,,Ms. Hay,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+22,21,216,196,20250125,20250126,20250125,21,2,4447561772,3576129254,DT01002641,1,47.48,47.48,0.00,0.00,0.00,0.00,2025-01-25,"Size:8 inches,Style:Style 1,Personalization:Ms. Burkhardt",8 inches,Style 1,,,Ms. Burkhardt,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+23,25,237,195,20250125,20250126,20250125,22,2,4460792299,3576091808,MH02077559,1,34.98,34.98,167.92,14.99,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Red,Personalization:Luziana",,"Red Santa,Color of name:Red",,,Luziana,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+24,25,237,195,20250125,20250126,20250125,22,2,4460792297,3576091808,MH02077579,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Green,Personalization:Maliq Cho",,"Red Santa,Color of name:Green",,,Maliq Cho,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+25,25,237,195,20250125,20250126,20250125,22,2,4460792293,3576091808,MH02077579,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Green,Personalization:Cruz",,"Red Santa,Color of name:Green",,,Cruz,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+26,25,237,195,20250125,20250126,20250125,22,2,4460792291,3576091808,MH02077579,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Green,Personalization:Mariana",,"Red Santa,Color of name:Green",,,Mariana,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+27,25,237,195,20250125,20250126,20250125,22,2,4447513072,3576091808,MH02077559,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Red,Personalization:Daniel",,"Red Santa,Color of name:Red",,,Daniel,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+28,25,237,195,20250125,20250126,20250125,22,2,4447513066,3576091808,MH02077559,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Red,Personalization:Jessenia",,"Red Santa,Color of name:Red",,,Jessenia,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+29,25,237,195,20250125,20250126,20250125,22,2,4447513062,3576091808,MH02077579,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Green,Personalization:Javian Evan",,"Red Santa,Color of name:Green",,,Javian Evan,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+30,25,237,195,20250125,20250126,20250125,22,2,4447513058,3576091808,MH02077519,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-25,"Style:Red Santa,Color of name:Black,Personalization:Hubby",,"Red Santa,Color of name:Black",,,Hubby,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+31,32,239,234,20250125,20250126,20250125,23,2,4447503736,3582295809,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-25,"Size:8 x 10 inches,Style:Style 6,Personalization:Kane’s First Valentine’s Day—-Font B",8 x 10 inches,Style 6,,,Kane’s First Valentine’s Day—-Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+32,32,191,233,20250124,20250126,20250124,24,2,4446728810,3581679271,FT32101971,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-24,"Size:8 x 10 inches,Style:Style 5,Personalization:Mia’s first Valentine’s Day",8 x 10 inches,Style 5,,,Mia’s first Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+33,12,198,191,20250124,20250126,20250124,25,2,4446373142,3575209284,LM01NA487S1,1,24.98,24.98,14.99,5.99,0.00,0.00,2025-01-24,"Style:Style 1,Personalization:Ryan + Olivia , 10.01.2024",,Style 1,,,"Ryan + Olivia , 10.01.2024",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+34,5,86,190,20250123,20250125,20250123,26,2,4445764136,3574734048,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-23,"Size:4 inches,Material:Wood,Personalization:Emily&#39;s Bookstore",4 inches,,,Wood,Emily&#39;s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+35,32,40,229,20250123,20250125,20250123,27,2,4458307631,3580360907,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-23,"Size:8 x 10 inches,Style:Style 6,Personalization:Cameron",8 x 10 inches,Style 6,,,Cameron,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+36,32,132,227,20250122,20250125,20250122,28,2,4457918193,3580053577,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-22,"Size:8 x 10 inches,Style:Style 6,Personalization:1. Lucia&#39;s First Valentine&#39;s Day
+2. Font A",8 x 10 inches,Style 6,,,1. Lucia&#39;s First Valentine&#39;s Day 2. Font A,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+37,16,140,223,20250122,20250125,20250122,29,2,4457221635,3579510257,DT13016473,1,62.48,62.48,37.49,5.99,0.00,0.00,2025-01-22,"Size:10 inches,Color + Style:White + Style 2,Personalization:Mrs. Bright","10 inches,Color + Style:White + Style 2",,,,Mrs. Bright,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+38,32,65,222,20250121,20250125,20250121,30,2,4443748756,3579312965,FT32101971,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-21,"Size:8 x 10 inches,Style:Style 5,Personalization:Kingston’s first Valentine’s day - font a",8 x 10 inches,Style 5,,,Kingston’s first Valentine’s day - font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+39,16,79,171,20250121,20250125,20250121,31,2,4443218144,3572729116,DT13016461,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-21,"Size:8 inches,Color + Style:White + Style 2,Personalization:Miss Poole","8 inches,Color + Style:White + Style 2",,,,Miss Poole,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+40,5,206,168,20250121,20250123,20250121,32,2,4456254779,3572583454,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-21,"Size:5 inches,Material:Wood,Personalization:ALEX’S",5 inches,,,Wood,ALEX’S,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+41,5,53,167,20250121,20250123,20250121,33,2,4442907492,3572487642,CF638070478,1,32.48,32.48,19.49,5.99,0.00,0.00,2025-01-21,"Size:6 inches,Material:Wood,Personalization:Glenda’s Bookstore",6 inches,,,Wood,Glenda’s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+42,32,123,165,20250120,20250125,20250120,34,2,4442524016,3572190884,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-20,"Size:8 x 10 inches,Style:Style 6,Personalization:Charlie’s First Valentine’s Day",8 x 10 inches,Style 6,,,Charlie’s First Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+43,19,37,217,20250120,20250123,20250120,35,2,4442351230,3578209421,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-20,"Style:Style 2,Personalization:Chase & Izzy, A Thousand Years, Christina Perri",,Style 2,,,"Chase & Izzy, A Thousand Years, Christina Perri",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+44,19,135,215,20250120,20250123,20250120,36,2,4455505797,3578169709,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-20,"Style:Style 1,Personalization:Good To Be Alive
+Andy Grammer",,Style 1,,,Good To Be Alive Andy Grammer,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+45,19,39,214,20250120,20250123,20250120,37,2,4441848138,3577820429,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-20,"Style:Style 1,Personalization:2. Say You Won’t Let Go
+3. James Arthur",,Style 1,,,2. Say You Won’t Let Go 3. James Arthur,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+46,3,178,157,20250120,20250123,20250120,38,2,4441802300,3571615820,MG09102154,2,24.88,49.76,29.86,7.99,0.00,0.00,2025-01-20,"Style:Style 2,Personalization:Saved The Best For Last-Vanessa Williams
+ https://youtu.be/5EdmHSTwmWY?si=Ia1z6skpW0avuJ3g",,Style 2,,,Saved The Best For Last-Vanessa Williams  https://youtu.be/5EdmHSTwmWY?si=Ia1z6skpW0avuJ3g,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+47,19,188,212,20250119,20250123,20250119,39,2,4454533473,3577419155,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-19,"Style:Style 4,Personalization:1.
+2. I&#39;m Gonna Love You
+3. Carrie Underwood & Cody Johnson
+4. 4 pictures sent in message",,Style 4,,,1. 2. I&#39;m Gonna Love You 3. Carrie Underwood & Cody Johnson 4. 4 pictures sent in message,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+48,19,68,210,20250119,20250123,20250119,40,2,4441028214,3577158875,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-19,"Style:Style 4,Personalization:Heartbeat Song by Kelly Clarkson",,Style 4,,,Heartbeat Song by Kelly Clarkson,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+49,20,95,209,20250119,20250125,20250119,41,2,4454194655,3577153627,TD99034973,1,42.48,42.48,25.49,5.99,0.00,0.00,2025-01-19,"Thickness Size:0.59 Inches Thick,Style:Style 2,Personalization:Ms. Hagmaier",0.59 Inches Thick,Style 2,,,Ms. Hagmaier,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+50,32,183,208,20250119,20250125,20250119,42,2,4454072261,3577057905,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-19,"Size:8 x 10 inches,Style:Style 6,Personalization:Boone’s first Valentine’s Day -font b",8 x 10 inches,Style 6,,,Boone’s first Valentine’s Day -font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+51,19,92,145,20250119,20250122,20250119,43,2,4453651005,3570605524,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-19,"Style:Style 1,Personalization:Joy of my Life Chris Stapleton",,Style 1,,,Joy of my Life Chris Stapleton,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+52,19,55,143,20250119,20250122,20250119,44,2,4453612707,3570577640,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-19,"Style:Style 1,Personalization:1. Bo & Mikhel
+2. Malibu
+3. Miley Cyrus
+4. Will send photo",,Style 1,,,1. Bo & Mikhel 2. Malibu 3. Miley Cyrus 4. Will send photo,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+53,3,156,205,20250119,20250122,20250119,45,2,4453602455,3576697247,MG09102154,1,24.88,24.88,14.93,5.99,0.00,0.00,2025-01-19,"Style:Style 2,Personalization:1-You make my dreams came true Daryl Hall & John Oates
+2-https://www.youtube.com/watch?v=EErSKhC0CZs",,Style 2,,,1-You make my dreams came true Daryl Hall & John Oates 2-https://www.youtube.com/watch?v=EErSKhC0CZs,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+54,19,244,203,20250119,20250122,20250119,46,2,4440196608,3576490251,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-19,"Style:Style 1,Personalization:Toast and a Spirit by Vacation Manor",,Style 1,,,Toast and a Spirit by Vacation Manor,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+55,19,164,141,20250118,20250122,20250118,47,2,4453275917,3570332606,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:Song name: Imma Be
+Artist name: Black Eyed Peas",,Style 1,,,Song name: Imma Be  Artist name: Black Eyed Peas,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+56,19,164,139,20250118,20250122,20250118,48,2,4453258799,3570319908,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:Song name: Pink Skies (Demo)
+Artist name: Wiley From Atlanta",,Style 1,,,Song name: Pink Skies (Demo)  Artist name: Wiley From Atlanta,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+57,19,194,201,20250118,20250122,20250118,49,2,4453235051,3576419463,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:1
+2 downtown
+3 macklemore",,Style 1,,,1 2 downtown 3 macklemore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+58,19,3,200,20250118,20250122,20250118,50,2,4453199429,3576392003,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:2. Snowman
+3. Sia",,Style 1,,,2. Snowman 3. Sia,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+59,19,181,199,20250118,20250122,20250118,51,2,4439863302,3576207605,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:Song Name: Mornings with you
+Artist Name: Flatland Cavalry",,Style 1,,,Song Name: Mornings with you Artist Name: Flatland Cavalry,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+60,32,125,194,20250118,20250125,20250118,52,2,4439652116,3576041487,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-18,"Size:8 x 10 inches,Style:Style 6,Personalization:Rosalina’s first Valentine’s Day",8 x 10 inches,Style 6,,,Rosalina’s first Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+61,19,159,136,20250118,20250122,20250118,53,2,4452734901,3569932982,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-18,"Style:Style 1,Personalization:Stuck with u - Justin Bieber & Ariana Grande",,Style 1,,,Stuck with u - Justin Bieber & Ariana Grande,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+62,32,220,128,20250118,20250125,20250118,54,2,4452303737,3569615870,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-18,"Size:10 x 12 inches,Style:Style 6,Personalization:Piper’s 1st Valentine’s Day 
+
+
+font: a",10 x 12 inches,Style 6,,,Piper’s 1st Valentine’s Day    font: a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+63,19,185,121,20250117,20250121,20250117,55,2,4437895394,3568573324,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-17,"Style:Style 1,Personalization:2. Starting Over 3. Chris Stapleton",,Style 1,,,2. Starting Over 3. Chris Stapleton,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+64,19,243,189,20250117,20250121,20250117,56,2,4450905051,3574615485,MG01107417,1,37.47,37.47,89.92,11.99,0.00,0.00,2025-01-17,"Style:Style 4,Personalization:Song: The Middle
+Artist: Grey, Maren Morris, and Zedd",,Style 4,,,"Song: The Middle Artist: Grey, Maren Morris, and Zedd",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+65,19,243,189,20250117,20250121,20250117,56,2,4450905049,3574615485,MG01107415,1,37.47,37.47,0.00,0.00,0.00,0.00,2025-01-17,"Style:Style 1,Personalization:Song name: Mama&#39;s Hand
+Artist: Queen Naija",,Style 1,,,Song name: Mama&#39;s Hand Artist: Queen Naija,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+66,19,243,189,20250117,20250121,20250117,56,2,4437859624,3574615485,MG01107417,1,37.47,37.47,0.00,0.00,0.00,0.00,2025-01-17,"Style:Style 4,Personalization:Song Name: Say Hey
+Artist Name: Michael Franti",,Style 4,,,Song Name: Say Hey Artist Name: Michael Franti,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+67,19,243,189,20250117,20250121,20250117,56,2,4437859622,3574615485,MG01107415,1,37.47,37.47,0.00,0.00,0.00,0.00,2025-01-17,"Style:Style 1,Personalization:Song: A Mother&#39;s Prayer
+Artist: K. Michelle",,Style 1,,,Song: A Mother&#39;s Prayer Artist: K. Michelle,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+68,19,236,188,20250116,20250121,20250116,57,2,4450857871,3574579117,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:2. Hold On
+3. Michael Bublé 
+4. will send picture!",,Style 1,,,2. Hold On 3. Michael Bublé  4. will send picture!,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+69,19,103,120,20250116,20250121,20250116,58,2,4437765508,3568470718,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:2. Faithfully
+3. Journey",,Style 1,,,2. Faithfully 3. Journey,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+70,19,62,119,20250116,20250121,20250116,59,2,4437727144,3568440384,MG01107416,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 5,Personalization:1. 
+2. Despacito (custom Tap Tap version)
+3. Luis Fobsu, Daddy Yankee, Justin Bieber
+4. Will send via message",,Style 5,,,"1.  2. Despacito (custom Tap Tap version) 3. Luis Fobsu, Daddy Yankee, Justin Bieber 4. Will send via message",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+71,32,127,187,20250116,20250125,20250116,60,2,4437647288,3574447997,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-16,"Size:8 x 10 inches,Style:Style 6,Personalization:Dallas’ First Valentine’s Day-font b",8 x 10 inches,Style 6,,,Dallas’ First Valentine’s Day-font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+72,19,105,186,20250116,20250121,20250116,61,2,4450563053,3574349851,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:Sleeping Sculpture by Abby Holliday",,Style 1,,,Sleeping Sculpture by Abby Holliday,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+73,17,190,116,20250116,20250121,20250116,62,2,4450399051,3568146262,MG03107448,1,34.98,34.98,20.99,5.99,0.00,0.00,2025-01-16,"Style:Style 2,Personalization:1) Selah - I Will Carry You (Audrey&#39;s Song)
+2) https://www.youtube.com/watch?v=61ncM07RU_U",,Style 2,,,1) Selah - I Will Carry You (Audrey&#39;s Song) 2) https://www.youtube.com/watch?v=61ncM07RU_U,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+74,19,229,115,20250116,20250120,20250116,63,2,4450312261,3568078188,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:2. Greatest Love Story 3. LANCO (time start 1:38 time end 2:05)",,Style 1,,,2. Greatest Love Story 3. LANCO (time start 1:38 time end 2:05),0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+75,19,60,185,20250116,20250120,20250116,64,2,4437195994,3574098669,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:2. Song Name: I Don&#39;t Wanna Go To Heaven
+3. Artist: Nate Smith",,Style 1,,,2. Song Name: I Don&#39;t Wanna Go To Heaven 3. Artist: Nate Smith,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+76,4,238,184,20250116,20250118,20250116,65,2,4450209235,3574073291,CF163056580,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-16,"Style:Style 2,Material:Wood,Personalization:No name
+The Holy Bible
+Ben Hur
+The Pilgrims Progress
+Mere Christianity
+The Hiding Place
+Gilead 
+Through Gates of Splendor
+The Lord of the Rings
+The Lion The Witch and The Wardrobe",,Style 2,,Wood,No name The Holy Bible Ben Hur The Pilgrims Progress Mere Christianity The Hiding Place Gilead  Through Gates of Splendor The Lord of the Rings The Lion The Witch and The Wardrobe,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+77,19,5,111,20250116,20250120,20250116,66,2,4449993287,3567832364,MG01107418,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 3,Personalization:1.  Stacy & Everardo
+2.   Amar De Nuevo
+3. Rauw Alejandro",,Style 3,,,1.  Stacy & Everardo 2.   Amar De Nuevo 3. Rauw Alejandro,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+78,19,14,182,20250116,20250120,20250116,67,2,4449974685,3573890987,MG01107415,1,37.47,37.47,22.48,5.00,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:1. Let’s live for today 
+2. The Grass Roots",,Style 1,,,1. Let’s live for today  2. The Grass Roots,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+79,19,76,181,20250116,20250120,20250116,68,2,4449951611,3573873933,MG01107416,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 5,Personalization:2. Counting my blessings
+3. Seph Schlueter",,Style 5,,,2. Counting my blessings 3. Seph Schlueter,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+80,19,215,180,20250116,20250120,20250116,69,2,4436909508,3573871753,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:Song:
+2. Can&#39;t Help Falling in Love
+3. Elvis Presley",,Style 1,,,Song:  2. Can&#39;t Help Falling in Love  3. Elvis Presley,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+81,19,54,179,20250116,20250120,20250116,70,2,4436834436,3573814571,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 2,Personalization:1. Brittany & Erica 2.Home 3. Blue October",,Style 2,,,1. Brittany & Erica 2.Home 3. Blue October,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+82,19,109,178,20250116,20250120,20250116,71,2,4449850205,3573799375,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:2. Coastin’
+3. Boney James featuring Lalah Hathaway",,Style 1,,,2. Coastin’ 3. Boney James featuring Lalah Hathaway,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+83,19,141,177,20250116,20250120,20250116,72,2,4449845627,3573796187,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 1,Personalization:1.
+2. Amar De Nuevo 
+3. Rauw Alejandro 
+4.",,Style 1,,,1. 2. Amar De Nuevo  3. Rauw Alejandro  4.,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+84,19,196,110,20250116,20250120,20250116,73,2,4449790119,3567682878,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-16,"Style:Style 4,Personalization:1 blank, 
+2 Head Over Heels 
+3 Tears for Fears",,Style 4,,,"1 blank,  2 Head Over Heels  3 Tears for Fears",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+85,5,209,175,20250115,20250118,20250115,74,2,4449578987,3573590467,CF638070478,1,32.48,32.48,19.49,5.99,0.00,0.00,2025-01-15,"Size:6 inches,Material:Wood,Personalization:Justin’s Bookstore",6 inches,,,Wood,Justin’s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+86,19,113,107,20250115,20250120,20250115,75,2,4449560385,3567502386,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 1,Personalization:2. I think I’m in love with you
+3. Chris Stapleton",,Style 1,,,2. I think I’m in love with you 3. Chris Stapleton,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+87,19,222,103,20250115,20250120,20250115,76,2,4449255913,3567259604,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 1,Personalization:1. 
+2. I’ll Still Love You
+3. Abby Anderson",,Style 1,,,1.  2. I’ll Still Love You 3. Abby Anderson,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+88,19,67,101,20250115,20250120,20250115,77,2,4449178781,3567198718,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 1,Personalization:Long Haul 
+Ian Munsick",,Style 1,,,Long Haul  Ian Munsick,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+89,32,227,173,20250115,20250123,20250115,78,2,4449108185,3573220229,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-15,"Size:10 x 12 inches,Style:Style 6,Personalization:Connor’s first Valentine’s Day
+
+2. Font B",10 x 12 inches,Style 6,,,Connor’s first Valentine’s Day  2. Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+90,19,48,100,20250115,20250118,20250115,79,2,4436061282,3567135148,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 4,Personalization:Song name: Beautiful Things
+Artist: Benson Boone",,Style 4,,,Song name: Beautiful Things Artist: Benson Boone,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+91,19,44,172,20250115,20250118,20250115,80,2,4435935722,3573112487,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 2,Personalization:Nadia & Billy 
+You are the First, My Last, My Everything
+Barry White",,Style 2,,,"Nadia & Billy  You are the First, My Last, My Everything Barry White",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+92,19,42,170,20250115,20250118,20250115,81,2,4448439597,3572704783,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-15,"Style:Style 1,Personalization:1. 
+2. Hey, Honey - Live From Chicago, May 2024
+3. The 502s",,Style 1,,,"1.  2. Hey, Honey - Live From Chicago, May 2024 3. The 502s",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+93,19,13,169,20250114,20250118,20250114,82,2,4448346599,3572632513,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 1,Personalization:1. Sargun Singh 
+2. Endless 
+3. The PropheC
+4. Sending picture",,Style 1,,,1. Sargun Singh  2. Endless  3. The PropheC 4. Sending picture,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+94,19,108,95,20250114,20250118,20250114,83,2,4448102139,3566394494,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 1,Personalization:2.How sweet it is3.James Taylor",,Style 1,,,2.How sweet it is3.James Taylor,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+95,19,149,94,20250114,20250117,20250114,84,2,4434861818,3566202062,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 2,Personalization:1) Ben & McKayla
+2) Telling on my Heart
+3) Casey Donahew",,Style 2,,,1) Ben & McKayla 2) Telling on my Heart 3) Casey Donahew,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+96,19,41,93,20250114,20250117,20250114,85,2,4434848614,3566191840,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 4,Personalization:2. Must Be Love
+3. Laufey",,Style 4,,,2. Must Be Love 3. Laufey,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+97,19,120,92,20250114,20250117,20250114,86,2,4447805199,3566170352,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 1,Personalization:2. This very moment
+3. K-ci and Jojo",,Style 1,,,2. This very moment 3. K-ci and Jojo,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+98,19,61,87,20250114,20250117,20250114,87,2,4447671245,3566066854,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 2,Personalization:Carla & Matthias / Song : Amazed - Lonestar",,Style 2,,,Carla & Matthias / Song : Amazed - Lonestar,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+99,19,33,86,20250114,20250117,20250114,88,2,4447522847,3565954980,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 1,Personalization:Conversations In The Dark 
+John Legend",,Style 1,,,Conversations In The Dark  John Legend,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+100,19,217,84,20250114,20250117,20250114,89,2,4447309043,3565797910,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-14,"Style:Style 4,Personalization:Song- There’s no way 
+Band-Alabama",,Style 4,,,Song- There’s no way  Band-Alabama,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+101,32,173,83,20250114,20250122,20250114,90,2,4434298300,3565763136,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-14,"Size:8 x 10 inches,Style:Style 6,Personalization:Michael’s First Valentine’s Day
+Font B",8 x 10 inches,Style 6,,,Michael’s First Valentine’s Day Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+102,10,182,82,20250114,20250116,20250114,91,2,4434282028,3565750510,CF112062728,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-14,"Size -  Material:4 Inches - Wood,Style:Style 3,Personalization:Virginia",4 Inches - Wood,Style 3,,,Virginia,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+103,10,182,161,20250114,20250116,20250114,91,2,4434280474,3571769517,CF112062728,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-14,"Size -  Material:4 Inches - Wood,Style:Style 3,Personalization:Virginia",4 Inches - Wood,Style 3,,,Virginia,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+104,19,88,158,20250113,20250117,20250113,92,2,4434114906,3571634305,MG01107416,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 5,Personalization:I who have nothing 
+Luther Vandress",,Style 5,,,I who have nothing  Luther Vandress,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+105,19,78,79,20250113,20250117,20250113,93,2,4433903168,3565461642,MG01107418,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 3,Personalization:1. I Glued My Balls to My Butthole Again 2. Obscurest Vinyl",,Style 3,,,1. I Glued My Balls to My Butthole Again 2. Obscurest Vinyl,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+106,19,231,156,20250113,20250117,20250113,94,2,4433745688,3571330827,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 4,Personalization:Remember when, Alan Jackson",,Style 4,,,"Remember when, Alan Jackson",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+107,5,153,155,20250113,20250115,20250113,95,2,4433658782,3571262945,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-13,"Size:5 inches,Material:Wood,Personalization:Victoria’s Bookstore",5 inches,,,Wood,Victoria’s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+108,19,89,77,20250113,20250116,20250113,96,2,4446537457,3565211612,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 1,Personalization:Song name : By your side 
+Artist name: Sade",,Style 1,,,Song name : By your side  Artist name: Sade,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+109,19,73,153,20250113,20250116,20250113,97,2,4433490178,3571130673,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 1,Personalization:2. Mornings with you
+3. Flatland cavalry and Kaitlin butts 
+4. Sent via messenger",,Style 1,,,2. Mornings with you 3. Flatland cavalry and Kaitlin butts  4. Sent via messenger,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+110,19,161,75,20250113,20250116,20250113,98,2,4433372478,3565043406,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 1,Personalization:Johnny & Molly",,Style 1,,,Johnny & Molly,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+111,5,2,151,20250113,20250115,20250113,99,2,4446314761,3571031995,CF638070478,1,44.98,44.98,26.99,5.99,0.00,0.00,2025-01-13,"Size:6 inches + Box,Material:Wood,Personalization:DARIEAL",6 inches + Box,,,Wood,DARIEAL,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+112,19,203,74,20250113,20250115,20250113,100,2,4446237101,3564986144,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 1,Personalization:God Gave Me You by Blake Shelton",,Style 1,,,God Gave Me You by Blake Shelton,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+113,19,50,150,20250113,20250115,20250113,101,2,4446226885,3570967181,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-13,"Style:Style 1,Personalization:2. ALL MY LOVE
+3. Coldplay 
+
+From the official lyric visualizer",,Style 1,,,2. ALL MY LOVE 3. Coldplay   From the official lyric visualizer,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+114,5,138,144,20250112,20250115,20250112,102,2,4445734135,3570596921,CF638070478,1,32.48,32.48,19.49,5.99,0.00,0.00,2025-01-12,"Size:6 inches,Material:Wood,Personalization:Megan&#39;s Brookestore",6 inches,,,Wood,Megan&#39;s Brookestore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+115,32,162,72,20250112,20250118,20250112,103,2,4432745622,3564559244,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-12,"Size:8 x 10 inches,Style:Style 6,Personalization:Raleigh’s first Valentine’s Day",8 x 10 inches,Style 6,,,Raleigh’s first Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+116,5,240,70,20250112,20250116,20250112,104,2,4432564178,3564415638,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-12,"Size:5 inches,Material:Wood,Personalization:Heather&#39;s Bookshop",5 inches,,,Wood,Heather&#39;s Bookshop,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+117,32,186,140,20250112,20250121,20250112,105,2,4432461000,3570324533,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-12,"Size:8 x 10 inches,Style:Style 6,Personalization:1.   Our Little Valentine
+2.  Theodore’s First Valentines Day 
+      2024. 
+Font B",8 x 10 inches,Style 6,,,1.   Our Little Valentine 2.  Theodore’s First Valentines Day        2024.  Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+118,26,96,69,20250112,20250116,20250112,106,2,4432404462,3564290320,CF03063052,2,29.98,59.96,35.98,8.99,0.00,0.00,2025-01-12,"Size:4 inches,Style:Style C,Personalization:1st ornament:
+Marley
+2024
+
+Second ornament:
+Stella 
+2024",4 inches,Style C,,,1st ornament: Marley 2024  Second ornament: Stella  2024,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+119,19,148,68,20250112,20250115,20250112,107,2,4432382588,3564272812,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-12,"Style:Style 4,Personalization:Song name - Thats What Friends Are For by Dionne Warwick",,Style 4,,,Song name - Thats What Friends Are For by Dionne Warwick,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+120,19,151,134,20250112,20250115,20250112,108,2,4444849351,3569919619,MG01107418,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-12,"Style:Style 3,Personalization:2. Lying Eyes 3. Eagles",,Style 3,,,2. Lying Eyes 3. Eagles,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+121,19,71,64,20250112,20250115,20250112,109,2,4444811763,3563910640,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-12,"Style:Style 1,Personalization:1.
+2. Beautiful Things 
+3. Benson Boone
+4. I will send it, thank you!",,Style 1,,,"1. 2. Beautiful Things  3. Benson Boone 4. I will send it, thank you!",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+122,19,23,130,20250111,20250115,20250111,110,2,4444472077,3569636739,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 1,Personalization:1 Blank
+2. porch swing Angel 
+3. Muscadine Bloodline
+4. Sending via message.",,Style 1,,,1 Blank 2. porch swing Angel  3. Muscadine Bloodline 4. Sending via message.,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+123,4,219,129,20250111,20250115,20250111,111,2,4444465061,3569631635,CF163056578,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-11,"Style:Style 1,Material:Wood,Personalization:1. Logan
+2. 
+Dune 
+Ubik
+The Inferno
+Frankenstein
+How Do You Live?
+Slaughterhouse 5
+2001 A Space Odyssey 
+Down and Out in Paris and London",,Style 1,,Wood,1. Logan 2.  Dune  Ubik The Inferno Frankenstein How Do You Live? Slaughterhouse 5 2001 A Space Odyssey  Down and Out in Paris and London,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+124,19,131,127,20250111,20250115,20250111,112,2,4444338463,3569535239,MG01107417,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 4,Personalization:2. More Than You’ll Ever Know
+3. Boyz II Men",,Style 4,,,2. More Than You’ll Ever Know 3. Boyz II Men,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+125,19,213,126,20250111,20250115,20250111,113,2,4444213185,3569438607,MG01107418,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 3,Personalization:1. Nathan & Tammy
+2. Nobody but you
+3. Blake Shelton & Gwen Stefani",,Style 3,,,1. Nathan & Tammy 2. Nobody but you 3. Blake Shelton & Gwen Stefani,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+126,19,27,125,20250111,20250115,20250111,114,2,4443965989,3569251763,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 2,Personalization:Mr & Mrs. Boehm
+Broken
+Seether featuring Amy Lee",,Style 2,,,Mr & Mrs. Boehm Broken Seether featuring Amy Lee,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+127,19,165,63,20250111,20250115,20250111,115,2,4430969040,3563161990,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 1,Personalization:Dancing in the Sky
+Alex RV Philips",,Style 1,,,Dancing in the Sky Alex RV Philips,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+128,32,87,61,20250111,20250118,20250111,4,2,4443536029,3562948236,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-11,"Size:10 x 12 inches,Style:Style 6,Personalization:1. Everett’s First Valentine’s Day 2024
+2. Font a",10 x 12 inches,Style 6,,,1. Everett’s First Valentine’s Day 2024 2. Font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+129,19,136,60,20250111,20250115,20250111,116,2,4430673356,3562930298,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 1,Personalization:1. Ray & Lauren 
+2. Love You 
+3. Jay Webb 
+4. Will send pic",,Style 1,,,1. Ray & Lauren  2. Love You  3. Jay Webb  4. Will send pic,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+130,19,122,123,20250111,20250115,20250111,117,2,4430582070,3568841377,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-11,"Style:Style 1,Personalization:1.)
+2.) The Line 
+3.) Twenty-One Pilots",,Style 1,,,1.) 2.) The Line  3.) Twenty-One Pilots,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+131,32,225,58,20250111,20250118,20250111,118,2,4443330139,3562792932,FT32101965,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-11,"Size:8 x 10 inches,Style:Style 2,Personalization:Palmer’s First Valentine’s Day 
+
+Font 2",8 x 10 inches,Style 2,,,Palmer’s First Valentine’s Day   Font 2,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+132,32,147,122,20250111,20250118,20250111,119,2,4430472878,3568758013,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-11,"Size:10 x 12 inches,Style:Style 6,Personalization:Hatlynn, font 1, quote 2",10 x 12 inches,Style 6,,,"Hatlynn, font 1, quote 2",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+133,19,9,57,20250110,20250115,20250110,120,2,4443153547,3562654862,MG01107415,1,37.47,37.47,44.96,7.99,0.00,0.00,2025-01-10,"Style:Style 1,Personalization:Song name: sientes lo que siento
+Artist: virlan García",,Style 1,,,Song name: sientes lo que siento Artist: virlan García,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+134,19,9,57,20250110,20250115,20250110,120,2,4443153545,3562654862,MG01107419,1,37.47,37.47,0.00,0.00,0.00,0.00,2025-01-10,"Style:Style 2,Personalization:Name: Karen y Roberto
+Song name: Regalo de dios 
+Artist: Julion Alvarez",,Style 2,,,Name: Karen y Roberto Song name: Regalo de dios  Artist: Julion Alvarez,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+135,19,130,56,20250110,20250115,20250110,121,2,4430280246,3562622384,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-10,"Style:Style 1,Personalization:9 to 5
+Dolly Parton",,Style 1,,,9 to 5 Dolly Parton,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+136,19,202,118,20250110,20250115,20250110,165,2,4429982606,3568376845,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-10,"Style:Style 1,Personalization:1. 
+2. Suffering 
+3 Jorge Rivera-Herrans",,Style 1,,,1.  2. Suffering  3 Jorge Rivera-Herrans,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+137,19,98,117,20250110,20250114,20250110,123,2,4442556077,3568177179,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-10,"Style:Style 1,Personalization:Ron & Rylie
+We are who we are 
+Kesha",,Style 1,,,Ron & Rylie We are who we are  Kesha,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+138,15,106,54,20250110,20250111,20250110,124,2,4442318369,3562020824,MH12003796,1,39.98,39.98,23.99,5.99,0.00,0.00,2025-01-10,"Color:Black,Personalization:Juan Carlos",,,Black,,Juan Carlos,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+139,32,102,113,20250110,20250111,20250110,125,2,4442307679,3567988837,FT32101986,1,54.97,54.97,32.98,5.99,0.00,0.00,2025-01-10,"Size:10 x 12 inches,Style:Style 6,Personalization:Suhaavi’s first Valentine’s Day",10 x 12 inches,Style 6,,,Suhaavi’s first Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+140,5,200,112,20250110,20250111,20250110,126,2,4429304522,3567846883,CF638070478,1,44.98,44.98,26.99,5.99,0.00,0.00,2025-01-10,"Size:6 inches + Box,Material:Wood,Personalization:Paige&#39;s Bookstore",6 inches + Box,,,Wood,Paige&#39;s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+141,17,233,53,20250110,20250114,20250110,127,2,4442073551,3561836018,MG03107448,1,34.98,34.98,20.99,5.99,0.00,0.00,2025-01-10,"Style:Style 2,Personalization:1. Happily Ever After- Case
+2. https://youtu.be/QZ5hZ4i21Og?si=3-M_CXMaSQeB6E3f
+3. Etsy message sent",,Style 2,,,1. Happily Ever After- Case 2. https://youtu.be/QZ5hZ4i21Og?si=3-M_CXMaSQeB6E3f 3. Etsy message sent,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+142,19,234,50,20250109,20250114,20250109,128,2,4441728907,3561557482,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-09,"Style:Style 2,Personalization:Anthony & Amanda
+Song: One and Only
+Artist Name: Adele",,Style 2,,,Anthony & Amanda  Song: One and Only  Artist Name: Adele,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+143,11,46,106,20250109,20250118,20250109,129,2,4441664149,3567496893,DT13016587,1,84.98,84.98,50.99,5.99,0.00,0.00,2025-01-09,"Size:12 inches,Color + Style:Brown + Style 2,Personalization:Mrs. Shames","12 inches,Color + Style:Brown + Style 2",,,,Mrs. Shames,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+144,4,36,48,20250109,20250113,20250109,130,2,4441560427,3561421702,CF163056580,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-09,"Style:Style 2,Material:Wood,Personalization:1. Patty
+Book 1 - Fence Jumper
+Book 2 - Razor Girl
+Book 3 - The Women
+Book 4 - Nora Goes Off Script
+Book 5 - The Housemaid
+Book 6 - Unnatural Death
+Book 7 - The Cinnamon Roll Murder
+Book 8 - The Cliffs
+Book 9 - The Winemaker’s Wife
+Book 10 - James",,Style 2,,Wood,1. Patty Book 1 - Fence Jumper Book 2 - Razor Girl Book 3 - The Women Book 4 - Nora Goes Off Script Book 5 - The Housemaid Book 6 - Unnatural Death Book 7 - The Cinnamon Roll Murder Book 8 - The Cliffs Book 9 - The Winemaker’s Wife Book 10 - James,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+145,32,193,47,20250109,20250111,20250109,131,2,4428727830,3561416752,FT32101973,1,42.47,42.47,50.96,7.99,0.00,0.00,2025-01-09,"Size:8 x 10 inches,Style:Style 6,Personalization:The product personalization
+        
+    
+
+    
+                                        1.  Our Little 
+   Elsie&#39;s first Valentine&#39;s day
+2. b",8 x 10 inches,Style 6,,,The product personalization                                                             1.  Our Little     Elsie&#39;s first Valentine&#39;s day 2. b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+184,32,81,49,20250103,20250107,20250103,162,2,4433839145,3561446249,FT32101973,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-03,"Size:8 x 10 inches,Style:Style 6,Personalization:Hartley’s First Valentine’s Day - Font B",8 x 10 inches,Style 6,,,Hartley’s First Valentine’s Day - Font B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+146,32,193,47,20250109,20250111,20250109,131,2,4428727828,3561416752,FT32101963,1,42.47,42.47,0.00,0.00,0.00,0.00,2025-01-09,"Size:8 x 10 inches,Style:Style 1,Personalization:1. My first Valentine&#39;s day   (at the top) 
+      Love, Elsie                          (at the bottom)
+2.  b.",8 x 10 inches,Style 1,,,"1. My first Valentine&#39;s day   (at the top)        Love, Elsie                          (at the bottom) 2.  b.",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+147,19,167,46,20250109,20250113,20250109,132,2,4428702674,3561397050,MG01107415,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-09,"Style:Style 1,Personalization:From Time
+Drake and Jhené Aiko",,Style 1,,,From Time Drake and Jhené Aiko,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+148,32,187,105,20250109,20250118,20250109,133,2,4441481055,3567354189,FT32101973,1,42.47,42.47,50.96,7.99,0.00,0.00,2025-01-09,"Size:8 x 10 inches,Style:Style 6,Personalization:Salvatore’s First Valentine’s Day - font a",8 x 10 inches,Style 6,,,Salvatore’s First Valentine’s Day - font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+149,32,187,105,20250109,20250118,20250109,133,2,4441481053,3567354189,FT32101973,1,42.47,42.47,0.00,0.00,0.00,0.00,2025-01-09,"Size:8 x 10 inches,Style:Style 6,Personalization:Jeffrey’s First Valentine’s Day - font a",8 x 10 inches,Style 6,,,Jeffrey’s First Valentine’s Day - font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+150,19,83,104,20250109,20250113,20250109,134,2,4441454403,3567332937,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-09,"Style:Style 2,Personalization:1. Grandma Emily (Font 2)
+2. I Still Hear Mama Praying
+3. Chester D.T. Baldwin",,Style 2,,,1. Grandma Emily (Font 2) 2. I Still Hear Mama Praying 3. Chester D.T. Baldwin,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+151,5,126,102,20250109,20250111,20250109,56,2,4441290025,3567205151,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-09,"Size:4 inches,Material:Wood,Personalization:Emilia",4 inches,,,Wood,Emilia,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+152,32,7,43,20250109,20250111,20250109,135,2,4428291918,3561077294,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-09,"Size:8 x 10 inches,Style:Style 6,Personalization:Emmie’s first Valentine’s day 2025- font a",8 x 10 inches,Style 6,,,Emmie’s first Valentine’s day 2025- font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+153,7,172,99,20250109,20250111,20250109,136,2,4428154026,3566974235,PZ05017129,1,74.98,74.98,44.99,5.99,0.00,0.00,2025-01-09,"Size:10 x 12 inches,Frame Color + Map Style:Black + Heart,Personalization:1. Home is Where the Heart Is
+2. Rob and Nicole
+3. 11498 W Collina Vista Dr
+Star, ID 83669
+4. Mix color","10 x 12 inches,Frame Color + Map Style:Black + Heart",,,,"1. Home is Where the Heart Is 2. Rob and Nicole 3. 11498 W Collina Vista Dr Star, ID 83669 4. Mix color",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+154,32,180,98,20250108,20250110,20250108,137,2,4440472521,3566577929,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-08,"Size:8 x 10 inches,Style:Style 6,Personalization:Raffaella’s First Valentine’s Day 
+(Font B)",8 x 10 inches,Style 6,,,Raffaella’s First Valentine’s Day  (Font B),0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+155,32,230,39,20250108,20250110,20250108,138,2,4440347475,3560485202,FT32101971,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-08,"Size:8 x 10 inches,Style:Style 5,Personalization:Autumn’s first Valentine’s Day - font b",8 x 10 inches,Style 5,,,Autumn’s first Valentine’s Day - font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+156,32,38,96,20250108,20250110,20250108,139,2,4440340249,3566475745,FT32101973,1,42.47,42.47,25.48,5.99,0.00,0.00,2025-01-08,"Size:8 x 10 inches,Style:Style 6,Personalization:Travis’s first Valentine’s Day  -font b",8 x 10 inches,Style 6,,,Travis’s first Valentine’s Day  -font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+157,19,59,90,20250108,20250110,20250108,140,2,4427072024,3566121479,MG01107419,1,37.47,37.47,22.48,5.99,0.00,0.00,2025-01-08,"Style:Style 2,Personalization:1. Danny & Brandi
+2. Gonna Love You
+3. Parmalee",,Style 2,,,1. Danny & Brandi 2. Gonna Love You 3. Parmalee,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+158,14,11,35,20250108,20250110,20250108,141,2,4439842293,3560105888,CF74076366,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-08,"Size:6 inches,Color:Red,Personalization:The Lucena Family
+
+Girls:
+Guida
+Laura
+Josi
+
+Baby girl:
+Isis
+
+Boys:
+Felipe
+Gringo",6 inches,,Red,,The Lucena Family  Girls: Guida Laura Josi  Baby girl: Isis  Boys: Felipe Gringo,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+159,5,208,34,20250107,20250110,20250107,142,2,4426781452,3559902766,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-07,"Size:4 inches,Material:Wood,Personalization:Amanda",4 inches,,,Wood,Amanda,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+160,13,66,85,20250107,20250110,20250107,143,2,4439514275,3565845713,CF329074707,1,34.98,34.98,41.98,7.99,0.00,0.00,2025-01-07,"Size:5 inches,Style - Color:Boy - Blue,Personalization:The product personalization
+        
+    
+
+    
+                                        1. Jackson
+2. William
+3. 5 lbs 10 oz
+4. 19 1/2 inches
+5. November 7th
+6. 9:55 am
+7. Arlington Heights, Illinois
+8. 2022","5 inches,Style - Color:Boy - Blue",,,,"The product personalization                                                             1. Jackson 2. William 3. 5 lbs 10 oz 4. 19 1/2 inches 5. November 7th 6. 9:55 am 7. Arlington Heights, Illinois 8. 2022",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+161,13,66,85,20250107,20250110,20250107,143,2,4439514273,3565845713,CF329074710,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-07,"Size:5 inches,Style - Color:Girl - Pink,Personalization:1. Raegan
+2. Rose
+3. 6 lbs 5 oz
+4. 20 inches
+5. December 9th
+6. 5:50 am
+7. Arlington Heights, Illinois
+8. 2024","5 inches,Style - Color:Girl - Pink",,,,"1. Raegan 2. Rose 3. 6 lbs 5 oz 4. 20 inches 5. December 9th 6. 5:50 am 7. Arlington Heights, Illinois 8. 2024",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+162,4,137,81,20250107,20250110,20250107,144,2,4426599844,3565738611,CF163056578,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-07,"Style:Style 1,Material:Wood,Personalization:Cathy
+The Hopeful Gardener
+The Kind Grammarian
+The Bird Watcher&#39;s Wife
+The Intoxicating Smell of Books 
+Heiress to the Last Hawaiian Princess
+The Book Thief&#39;s Victim
+Cathy&#39;s Secret Book Nook
+My Favorite English Teacher
+The Dog Nanny",,Style 1,,Wood,Cathy The Hopeful Gardener The Kind Grammarian The Bird Watcher&#39;s Wife The Intoxicating Smell of Books  Heiress to the Last Hawaiian Princess The Book Thief&#39;s Victim Cathy&#39;s Secret Book Nook My Favorite English Teacher The Dog Nanny,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+163,26,210,33,20250107,20250110,20250107,145,2,4438872327,3559374556,CF03063052,1,29.98,29.98,17.99,7.99,0.00,0.00,2025-01-07,"Size:4 inches,Style:Style C,Personalization:Ashly 2024",4 inches,Style C,,,Ashly 2024,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+164,4,74,78,20250107,20250109,20250107,146,2,4425974496,3565231375,CF163056581,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-07,"Style:Style 2,Material:Acrylic,Personalization:Cup name: Waddle,      Books: Where the Crawdads Sing, To Kill a Mockingbird, Harris and Me, Last of the Good Guys, Dinner at Antoine&#39;s, Winter Garden, The River Road, The Witness,  Inn Boonsboro Trilogy",,Style 2,,Acrylic,Cup name: Waddle,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+165,6,139,30,20250106,20250109,20250106,147,2,4425595006,3558990134,CF622073073,1,22.48,22.48,26.98,7.99,0.00,0.00,2025-01-06,"Size:4 inches,Style:1,Personalization:Scottie",4 inches,1,,,Scottie,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+166,6,139,30,20250106,20250109,20250106,147,2,4425595004,3558990134,CF622073075,1,22.48,22.48,0.00,0.00,0.00,0.00,2025-01-06,"Size:4 inches,Style:3,Personalization:Henry",4 inches,3,,,Henry,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+167,9,99,71,20250106,20250109,20250106,148,2,4437864607,3564549719,CF86044295,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-06,"Material:Wood,Style:Style 3,Personalization:Claire",,Style 3,,Wood,Claire,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+168,5,235,67,20250106,20250108,20250106,149,2,4437424437,3564207035,CF638070474,1,22.48,22.48,40.47,9.99,0.00,0.00,2025-01-06,"Size:4 inches,Material:Wood,Personalization:Paula&#39;s bookstore",4 inches,,,Wood,Paula&#39;s bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+169,5,235,67,20250106,20250108,20250106,149,2,4437424435,3564207035,CF638070474,1,22.48,22.48,0.00,0.00,0.00,0.00,2025-01-06,"Size:4 inches,Material:Wood,Personalization:Heather&#39;s bookstore",4 inches,,,Wood,Heather&#39;s bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+170,5,235,67,20250106,20250108,20250106,149,2,4424729740,3564207035,CF638070474,1,22.48,22.48,0.00,0.00,0.00,0.00,2025-01-06,"Size:4 inches,Material:Wood,Personalization:Kristy&#39;s bookstore",4 inches,,,Wood,Kristy&#39;s bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+171,4,204,65,20250106,20250108,20250106,150,2,4437151149,3564002791,CF163056580,1,17.48,17.48,10.49,5.99,0.00,0.00,2025-01-06,"Style:Style 2,Material:Wood,Personalization:1. Name =  Sydni
+
+2. Book Titles:
+ #1.  Berenstain Bears
+#2.  Nothing Ever Happens at the South Pole
+#3.   Mysterious Benedict Society
+ #4.  My Side of the Mountain
+ #5.   A Voice in the Wind
+ #6.  The Hiding Place
+ #7.   Salt to the Sea
+  #8.   Piercing the Darkness
+   #9.  Pride and Prejudice",,Style 2,,Wood,1. Name =  Sydni    2. Book Titles:   #1.  Berenstain Bears  #2.  Nothing Ever Happens at the South Pole  #3.   Mysterious Benedict Society   #4.  My Side of the Mountain   #5.   A Voice in the Wind   #6.  The Hiding Place   #7.   Salt to the Sea    #8.   Piercing the Darkness     #9.  Pride and Prejudice,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+172,1,242,27,20250105,20250108,20250105,151,2,4424363460,3558043194,CF63083693,1,39.98,39.98,23.99,5.99,0.00,0.00,2025-01-05,"Size:4 inches,Color:Blue,Personalization:Leo&#39;s 
+7 lbs 9 oz
+20 in
+Nov 22
+6:20 am
+Hudson, WI
+2020",4 inches,,Blue,,"Leo&#39;s  7 lbs 9 oz 20 in Nov 22 6:20 am Hudson, WI 2020",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+173,5,155,26,20250105,20250107,20250105,152,2,4436284337,3557483786,CF638070478,1,32.48,32.48,19.49,5.99,0.00,0.00,2025-01-05,"Size:6 inches,Material:Wood,Personalization:Micah’s Bookshop",6 inches,,,Wood,Micah’s Bookshop,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+174,5,111,25,20250105,20250107,20250105,153,2,4423629602,3557464294,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-05,"Size:4 inches,Material:Wood,Personalization:Adrianne&#39;s Bookshop",4 inches,,,Wood,Adrianne&#39;s Bookshop,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+175,5,214,24,20250105,20250107,20250105,154,2,4423420728,3557302508,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-05,"Size:5 inches,Material:Wood,Personalization:Theresa’s bookshop",5 inches,,,Wood,Theresa’s bookshop,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+176,32,223,62,20250105,20250110,20250105,155,2,4423390914,3563130171,FT32101973,2,37.48,74.96,44.98,7.99,0.00,0.00,2025-01-05,"Size:8 x 10 inches,Style:Style 6,Personalization:Title: Sage&#39;s First Valentine&#39;s Day 2025
+Font: B",8 x 10 inches,Style 6,,,Title: Sage&#39;s First Valentine&#39;s Day 2025 Font: B,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+177,6,25,59,20250104,20250107,20250104,156,2,4423015266,3562828535,CF622073073,1,22.48,22.48,26.98,7.99,0.00,0.00,2025-01-04,"Size:4 inches,Style:1,Personalization:Ina 2024",4 inches,1,,,Ina 2024,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+178,10,25,59,20250104,20250107,20250104,156,2,4423015264,3562828535,CF110062754,1,22.48,22.48,0.00,0.00,0.00,0.00,2025-01-04,"Size -  Material:4 Inches - Wood,Style:Style 1,Personalization:Ina",4 Inches - Wood,Style 1,,,Ina,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+179,32,158,22,20250104,20250107,20250104,157,2,4435589443,3556984172,FT32101973,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-04,"Size:8 x 10 inches,Style:Style 6,Personalization:Forrest’s first Valentine’s Day - font 1",8 x 10 inches,Style 6,,,Forrest’s first Valentine’s Day - font 1,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+180,32,197,21,20250104,20250107,20250104,158,2,4435281295,3556762176,FT32101971,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-04,"Size:8 x 10 inches,Style:Style 5,Personalization:Esmé&#39;s First Valentine&#39;s Day 
+Font 2",8 x 10 inches,Style 5,,,Esmé&#39;s First Valentine&#39;s Day  Font 2,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+181,32,112,20,20250104,20250107,20250104,159,2,4422418008,3556543522,FT32101973,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-04,"Size:8 x 10 inches,Style:Style 6,Personalization:1. Our Little Valentine
+2. Vendon&#39;s First Valentine&#39;s Day",8 x 10 inches,Style 6,,,1. Our Little Valentine 2. Vendon&#39;s First Valentine&#39;s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+182,24,195,55,20250104,20250106,20250104,160,2,4434928813,3562290851,DS01007129,1,87.48,87.48,52.49,5.99,0.00,0.00,2025-01-04,"Size:10 x 12 inches,Frame Color &amp; Style:Brown + Style C,Personalization:Heart Dad
+Puzzle 1 - Liam, 2- Layla, 3- Ryder","10 x 12 inches,Frame Color &amp; Style:Brown + Style C",,,,"Heart Dad Puzzle 1 - Liam, 2- Layla, 3- Ryder",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+183,32,169,52,20250103,20250107,20250103,161,2,4421662956,3561730753,FT32101976,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-03,"Size:10 x 12 inches,Style:Style 1,Personalization:Sias Valentines Day",10 x 12 inches,Style 1,,,Sias Valentines Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+185,16,69,16,20250103,20250107,20250103,163,2,4421264982,3555672374,DT13016454,1,29.98,29.98,17.99,5.99,0.00,0.00,2025-01-03,"Size:6 inches,Color + Style:Black + Style 1,Personalization:Mr. Segura","6 inches,Color + Style:Black + Style 1",,,,Mr. Segura,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+186,32,163,15,20250103,20250107,20250103,164,2,4421255104,3555664914,FT32101973,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-03,"Size:8 x 10 inches,Style:Style 6,Personalization:Josie’s First Valentines Day
+Font A",8 x 10 inches,Style 6,,,Josie’s First Valentines Day Font A,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+187,20,35,14,20250103,20250106,20250103,165,2,4433667717,3555585382,TD99045187,1,24.98,24.98,14.99,5.99,0.00,0.00,2025-01-03,"Thickness Size:0.39 Inches Thick,Style:Style 2,Personalization:Miss Sickafoose",0.39 Inches Thick,Style 2,,,Miss Sickafoose,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+188,32,128,45,20250103,20250107,20250103,166,2,4421075070,3561249333,FT32101973,1,37.48,37.48,22.49,5.99,0.00,0.00,2025-01-03,"Size:8 x 10 inches,Style:Style 6,Personalization:Conrad 
+2025 
+
+Font b",8 x 10 inches,Style 6,,,Conrad  2025   Font b,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+189,14,144,13,20250103,20250104,20250103,167,2,4420748492,3555280076,CF74076361,1,39.98,39.98,23.99,5.99,0.00,0.00,2025-01-03,"Size:4 inches,Color:White,Personalization:The Mendez family
+
+Dad-Jualbert
+Mom-Meghann 
+Boy-Shae",4 inches,,White,,The Mendez family  Dad-Jualbert Mom-Meghann  Boy-Shae,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+190,2,17,12,20250103,20250104,20250103,168,2,4420716404,3555256112,MG08102151,1,24.88,24.88,14.93,5.99,0.00,0.00,2025-01-03,"Style:Style 1,Personalization:Turning page by Sleeping at Last",,Style 1,,,Turning page by Sleeping at Last,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+191,32,51,11,20250103,20250107,20250103,169,2,4420505886,3555095410,FT32101986,1,62.48,62.48,37.49,5.99,0.00,0.00,2025-01-03,"Size:10 x 12 inches,Style:Style 6,Personalization:Bella’s First Valentine’s Day-Font used in main stock photo-font b?",10 x 12 inches,Style 6,,,Bella’s First Valentine’s Day-Font used in main stock photo-font b?,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+192,32,129,10,20250103,20250107,20250103,170,2,4420499978,3555090796,FT32101973,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-03,"Size:8 x 10 inches,Style:Style 6,Personalization:Saylor&#39;s First Valentine&#39;s Day - Font 1",8 x 10 inches,Style 6,,,Saylor&#39;s First Valentine&#39;s Day - Font 1,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+193,25,224,42,20250102,20250107,20250102,171,2,4432856641,3560691231,MH02077546,1,34.98,34.98,41.98,8.99,0.00,0.00,2025-01-02,"Style:Reindeer Girl,Color of name:Brown,Personalization:1. Reindeer girl
+2. Cherish",,"Reindeer Girl,Color of name:Brown",,,1. Reindeer girl 2. Cherish,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+194,25,224,42,20250102,20250107,20250102,171,2,4420367748,3560691231,MH02077545,1,34.98,34.98,0.00,0.00,0.00,0.00,2025-01-02,"Style:Reindeer Boy,Color of name:Brown,Personalization:1. Reindeer Boy
+2. Cairo",,"Reindeer Boy,Color of name:Brown",,,1. Reindeer Boy  2. Cairo,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+195,16,10,9,20250102,20250107,20250102,172,2,4432615589,3554801272,DT13016479,1,62.48,62.48,37.49,5.99,0.00,0.00,2025-01-02,"Size:10 inches,Color + Style:Black + Style 1,Personalization:Mrs. Lyle","10 inches,Color + Style:Black + Style 1",,,,Mrs. Lyle,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+196,32,29,8,20250102,20250106,20250102,173,2,4432568401,3554764660,FT32101971,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-02,"Size:8 x 10 inches,Style:Style 5,Personalization:1. Joey’s First Valentine’s Day
+2. Font 1",8 x 10 inches,Style 5,,,1. Joey’s First Valentine’s Day 2. Font 1,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+197,32,170,7,20250102,20250104,20250102,174,2,4432565325,3554762312,FT32101971,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-02,"Size:8 x 10 inches,Style:Style 5,Personalization:Berklie’s first Valentine’s Day 2025, font 2",8 x 10 inches,Style 5,,,"Berklie’s first Valentine’s Day 2025, font 2",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+198,32,58,6,20250102,20250104,20250102,175,2,4420047240,3554740278,FT32101973,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-02,"Size:8 x 10 inches,Style:Style 6,Personalization:Lincoln’s first Valentine’s Day",8 x 10 inches,Style 6,,,Lincoln’s first Valentine’s Day,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+199,26,45,38,20250102,20250104,20250102,176,2,4432500831,3560411827,CF03063049,1,29.98,29.98,17.99,7.99,0.00,0.00,2025-01-02,"Size:4 inches,Style:Style B,Personalization:Heston 2024",4 inches,Style B,,,Heston 2024,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+200,32,31,37,20250102,20250104,20250102,177,2,4432484291,3560398615,FT32101973,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-02,"Size:8 x 10 inches,Style:Style 6,Personalization:Sophie’s First Valentine’s Day - font a",8 x 10 inches,Style 6,,,Sophie’s First Valentine’s Day - font a,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+201,5,18,5,20250102,20250103,20250102,178,2,4419901558,3554627694,CF638070474,1,22.48,22.48,13.49,5.99,0.00,0.00,2025-01-02,"Size:4 inches,Material:Wood,Personalization:Barb&#39;s Bookstore",4 inches,,,Wood,Barb&#39;s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+202,5,19,4,20250101,20250102,20250101,179,2,4418769370,3553778988,CF638070476,1,27.48,27.48,16.49,5.99,0.00,0.00,2025-01-01,"Size:5 inches,Material:Wood,Personalization:Marissa’s Bookstore",5 inches,,,Wood,Marissa’s Bookstore,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+203,16,100,3,20250101,20250103,20250101,180,2,4430897015,3553559514,DT13016454,1,29.98,29.98,17.99,5.99,0.00,0.00,2025-01-01,"Size:6 inches,Color + Style:Black + Style 1,Personalization:Mrs.McGuire","6 inches,Color + Style:Black + Style 1",,,,Mrs.McGuire,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+204,14,157,2,20250101,20250102,20250101,181,2,4418430534,3553519922,CF74076363,1,39.98,39.98,23.99,5.99,0.00,0.00,2025-01-01,"Size:4 inches,Color:Red,Personalization:The Gibbs Family
+Boy: Jon, Robbie
+Girl: Missy, Gwynne",4 inches,,Red,,"The Gibbs Family Boy: Jon, Robbie Girl: Missy, Gwynne",0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909
+205,32,146,1,20250101,20250102,20250101,182,2,4418413134,3553506432,FT32101973,1,49.98,49.98,29.99,5.99,0.00,0.00,2025-01-01,"Size:8 x 10 inches,Style:Style 6,Personalization:Ellis’s First Valentine’s Day- font A",8 x 10 inches,Style 6,,,Ellis’s First Valentine’s Day- font A,0.00,2025-09-25 09:39:09.499373,2025-09-25 09:39:09.499373,sold_order_items,batch_20250925_093909

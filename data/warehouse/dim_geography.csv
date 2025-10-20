@@ -1,0 +1,183 @@
+geography_key,location_hash,country_name,state_name,city_name,postal_code,continent,region,etsy_market,shipping_zone,currency_code,timezone,created_date,updated_date
+1,cb1d57e8e36acc28,United States,WV,Charles Town,25414,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+2,2ddb188783dd1bfe,United States,PA,Monaca,15061,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+3,e02d23447ca73e61,United States,OH,Cleveland,44111,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+4,3b9bf9417611a950,United States,LA,Hornbeck,71439,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+5,6cf1522fcc072c41,United States,OH,BURTON,44021,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+6,e37fd7ccb8d42f85,United States,SC,SPARTANBURG,29301-2935,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+7,5ed5b51c7fa234ac,United States,ND,Esmond,58332,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+8,915cf569416d1f51,United States,NE,Gering,69341,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+9,f9bfd470c79ff034,United States,VA,SALEM,24153,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+10,58b7eb979eb3e428,United States,FL,New Port Richey,34655,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+11,c0adfd4c2fe607a5,United States,TX,Katy,77450,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+12,eb9fc4f73f92f7a7,United States,TX,Plano,75024,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+13,fe149d8a9a006cb8,United States,TN,Martin,38237,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+14,8665fa553d4ba75a,United States,CA,Yorba Linda,92887,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+15,fd46127c9c22a00f,United States,IL,Channahon,60410,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+16,8d1902ddccdbd6ee,United States,VA,Fredericksburg,22407,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+17,463b05d524a928f7,United States,IL,ODELL,60460-8101,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+18,2df8507d9f0ca47b,United States,IN,Alexandria,46001,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+19,285b74fa13836c6d,United States,SC,Charleston,29414,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+20,c9122984ae6e5814,United States,TX,Converse,78109,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+21,e9e0fcc3d4e17aca,United States,KS,Silver Lake,66539,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+22,523e3a789731f8a0,United States,VA,LORTON,22079,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+23,f9f508dc837b4420,United States,MD,Crownsville,21032,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+24,c9b2cd5541bbcfc0,United States,NY,Staten Island,10306,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+25,e9c21f71274ae054,United States,NJ,Mays Landing,08330,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+26,ebef49f760f6fbbf,United States,MN,Roseville,55113,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+27,809ff33b511eabd1,United States,FL,Fort Lauderdale,33312,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+28,240c24c28ffaaa4d,United States,MA,Scituate,02066-2412,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+29,750015173f34dfcb,United States,IL,McHenry,60051,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+30,d771dcdd85253524,United States,WA,PUYALLUP,98374,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+31,f01012a13eda7977,United States,PA,Jefferson,15344,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+32,8740f51bbb03b04a,United States,CT,TRUMBULL,06611,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+33,a7acff917c6a59f0,United States,LA,Gonzales,70737,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+34,ec03d8e6cf9744ec,United States,TX,Portland,78374-3214,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+35,227df21bda598590,United States,WV,ROMNEY,26757-1033,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+36,73c7fdc37f5a72d0,United States,KS,Shawnee,66218,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+37,42c91d5f9f543699,United States,NY,Buffalo,14212,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+38,d4689443d92a6fe8,United States,WV,PRINCETON,24739,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+39,7f730fabd037327e,United States,NC,DUNN,28334,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+40,cf73376cde79b5ea,United States,WV,Inwood,25428-4461,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+41,81804ad045bc8a41,United States,NY,North Massapequa,11758-1328,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+42,fbb6691f772f6173,United States,MI,FARMINGTON HILLS,48336-1006,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+43,6a81ec716c474d65,United States,CO,Colorado Springs,80904-5253,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+44,d3d6dacccf18cddb,United States,WA,TACOMA,98445,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+45,6a81f6ecaa3083ac,United States,CA,Sylmar,91342,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+46,585d831d5f989423,United States,AZ,Gilbert,85295-0464,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+47,3104b242ad3ddc63,United States,MD,TAKOMA PARK,20912,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+48,a837c6ae4904f17a,United States,PA,Allentown,18103-3063,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+49,ccee39f767ecbe94,United States,CA,Sacramento,95829,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+50,2bab22860df64dbc,United States,AR,BENTONVILLE,72713,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+51,69f931df4db32504,United States,IL,NEW LENOX,60451,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+52,7d5d39d2c9a8c3bf,United States,NJ,MOUNT ROYAL,08061,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+53,934e246da6258864,United States,VA,RICHMOND,23220,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+54,e00831bcaab8d4e6,United States,AL,oxford,36203,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+55,492da80201f268ce,United States,FL,Largo,33778,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+56,21164af7d8798778,United States,PA,Phoenixville,19460,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+57,609096044ce2d906,United States,MN,Shakopee,55379,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+58,5b61549f795b072a,United States,CA,Roseville,95661,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+59,fd520b10f34ea166,United States,CA,LA CRESCENTA,91214,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+60,2a30d04a0ea1dff5,United States,GA,BUCHANAN,30113-3501,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+61,2817777fbb6a3198,United States,PA,Lancaster,17602,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+62,ec7e3b80a2a84e3c,United States,TX,Whitewright,75491,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+63,9040fb3168bc016e,United States,OH,LANCASTER,43130,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+64,98be199faf2dfb47,United States,IN,SOUTH BEND,46614,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+65,b2f855513855bf1a,United States,SC,Isle of palms,29451,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+66,117b2b4619ce16be,United States,CO,Denver,80229,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+67,ae589086ec7288b3,Vietnam,Ho Chi Minh,Thu Duc City,000000,Unknown,Other,International,International,USD,UTC,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+68,6569b8aa880ed529,United States,CA,Oakhurst,93644,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+69,d6121fe88336bba2,United States,CA,SAN FRANCISCO,94122,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+70,08581813f35484a7,United States,TN,MURFREESBORO,37129,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+71,15fc89e69451b469,United States,MD,BURTONSVILLE,20866,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+72,6201ab0cf1194cb8,United States,CA,VISTA,92083,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+73,d602b055a64172a3,United States,NC,Morrisville ,27560,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+74,d64f292b4378fe50,United States,GA,Ringgold,30736-8239,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+75,02387466e06e47c7,United States,OH,Shreve,44676,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+76,df5f2788e36675cf,United States,IL,Aledo,61231,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+77,5294a83424ca9c83,United States,ND,Mandan,58554,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+78,e2ad8eb7e6d93501,United States,MO,PIERCE CITY,65723,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+79,c93a0fb09fc3a80e,United States,DE,Wilmington ,19806,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+80,5c2d88d9858073c7,United States,NY,ASTORIA,11102-2812,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+81,9099b3fab165dd7d,United States,IL,Chicago,60657,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+82,ff4d78f854294723,United States,PA,PHILADELPHIA,19103-4385,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+83,d36059eca7105041,United States,TN,Bolivar,38008,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+84,12ae7abe76c44a13,United States,TX,League City,77573,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+85,972d2a70a6e0fb7a,United States,FL,LAKELAND,33811-1302,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+86,89ab4408bfbfe281,United States,NJ,Roselle,07203,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+87,d627c340ea96bd7f,United States,FL,Miramar,33025,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+88,29420acf80295eb9,United States,NJ,Trenton ,08610,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+89,65028fe17f74bd60,United States,IL,BETHANY,61914,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+90,a0983e4932706c78,United States,NY,WHITE PLAINS,10603,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+91,50e348530e61e3cb,United States,CO,PEYTON,80831,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+92,366bd37d700c7084,United States,MO,Kansas City,64128-1162,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+93,bb3ce4e10874700b,United States,CA,MOORPARK,93021,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+94,5f1bbc265fadbae6,United States,MT,BUTTE,59701,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+95,1d76d3af46b14944,United States,NJ,Little Egg Harbor Twp,08087-1716,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+96,93ae24583346a725,United States,CA,Torrance,90501,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+97,883ca5388f15d401,United States,MA,WEST NEWTON,02465,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+98,5b2ff477b3b862ab,United States,IL,PALATINE,60074-1222,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+99,62c62ed2f1ba875b,United States,WA,spokane,99205,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+100,a2768f381c540617,United States,SC,Goose Creek,29445,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+101,4880626a5fd998e1,United States,CA,Ontario,91762,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+102,fcd96a2a23b098e8,United States,OK,KANSAS,74347,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+103,7f54a4ff91207479,United States,GA,Gainesville,30506,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+104,f80eec6a136dcee9,United States,NV,Tonopah,89049,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+105,23079640256080dd,United States,GA,martinez,30907-2611,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+106,a8a126eeed98d57d,United States,OH,Lancaster,43130,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+107,c0a6543d2cd21fc2,United States,IA,DES MOINES,50309-1885,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+108,92207287200bc471,United States,MN,Coon Rapids,55448,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+109,d27eba9910216ba0,United States,NH,Milford,03055,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+110,4388d9f28759f08d,United States,PA,RIDGWAY,15853,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+111,d008ad9b0f90ff0b,United States,FL,Cape Coral,33993,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+112,87f4beefcf48714e,United States,NJ,GLENDORA,08029,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+113,36e5c32af7cea3ed,United States,MO,Cadet,63630,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+114,42d5e9c92a953e18,United States,VA,NORFOLK,23518,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+115,4d23d6093479d75d,United States,PA,Greensburg,15601,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+116,fb317c06e598511c,United States,MD,SYKESVILLE,21784,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+117,33e4180bfa73feed,United States,NY,BUFFALO,14226-1214,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+118,1ee99348215270a5,United States,NC,CHARLOTTE,28206,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+119,6e2e98420cbddecd,United States,TX,CALDWELL,77836,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+120,958734d9424381d4,United States,NE,La Vista,68128,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+121,5f984ce58513248d,United States,NC,Wilmington,28411-9404,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+122,351bc7ff96e4457a,United States,OH,Alliance,44601-2940,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+123,a20755ed6c3d9bf3,United States,TN,CLARKSVILLE,37040,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+124,d50b71ace9476cc9,United States,CA,Irvine ,92612,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+125,6b848d140497df5a,United States,PA,Philadelphia,19146,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+126,fc6ff5266423a36e,United States,NC,Cherryville,28021-3000,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+127,549250a2ce78514c,United States,OH,Cincinnati,45215,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+128,a5be3d6f8059fea6,United States,OR,MILWAUKIE,97267,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+129,72acf5748cad77b0,United States,NJ,NEPTUNE,07753,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+130,b25546089322e4b2,United States,VA,Nokesville,20181-1718,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+131,d3450495f2ea6f12,United States,KY,GREENVILLE,42345,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+132,5c701a411c01bab1,United States,PA,downingtown,19335,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+133,b4935c9a9291a293,United States,NJ,Aberdeen,07747,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+134,0cee7f75d5e61def,United States,SC,Columbia ,29203,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+135,e4ab5332996ecb65,United States,OK,Mustang,73064,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+136,64699c73a1b52deb,United States,ID,STAR,83669,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+137,40f13fad8526eb44,United States,NY,pleasant valley,12569,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+138,264a29a78504e29d,United States,NV,Las Vegas,89131,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+139,1fb81e20934d08b6,United States,NM,Las Cruces,88012,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+140,c7c3133966aefb2f,United States,OH,BLACKLICK,43004,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+141,a94b7a93b64795ce,United States,CA,NOVATO,94947,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+142,de4b507e203c4d73,United States,NJ,Monroe Township,08831-4646,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+143,cf882fc7fd868d41,United States,IL,Elk grove village,60007,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+144,0cb0fec7d504f86e,United States,MA,East Longmeadow,01028,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+145,05533b1e89ca1727,United States,SC,SIMPSONVILLE,29681,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+146,efddbe75a25cf284,United States,AR,Cabot,72023,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+147,719bc0bc38aadd6b,United States,OH,Ravenna,44266,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+148,28815723c17efc6a,United States,GA,Demorest,30535,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+149,968d29f79d54b51c,United States,OH,Piketon,45661,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+150,6fcdfdb67d7001bd,United States,IL,Morton,61550,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+151,5c1f5deb46b19d1f,United States,MN,Pine City,55063,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+152,13c4ca5e938d02cd,United States,MO,Van Buren,63965,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+153,93a62addf651dea9,United States,MA,Milton,02186,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+154,3f5866738d1833ce,United States,WA,Vancouver,98685,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+155,eb9de989e3b38ddf,United States,MI,Detroit,48219-3663,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+156,44c5dd047dc60df1,United States,CA,Burbank,91501-2935,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+157,2371bcad8e52620c,United States,TN,Murfreesboro,37128,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+158,bac9eca287ff2567,United States,CA,JOSHUA TREE,92252,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+159,760014652cfb3e1b,United States,KY,LEITCHFIELD,42754,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+160,e2d206d03faf66b3,United States,TX,Dayton,77535,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+161,fd228c1e5ee2b017,United States,FL,PARKLAND,33076-2511,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+162,ff61aa797f650dd3,United States,TX,Belton,76513,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+163,fb46f19541c289a9,United States,TX,Nocona,76255,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+164,1fa52b8a3d2e7bab,United States,IA,Humboldt,50548,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+165,351bc7ff96e4457a,United States,OH,Alliance,44601,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+166,58468888e1555751,United States,IN,Brazil,47834,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+167,0f043425eeb44980,United States,FL,OCALA,34473,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+168,6318f9a17a78861a,United States,CT,Bridgeport,06610,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+169,b4321a92f0306945,United States,FL,Odessa,33556,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+170,8214d992c8629175,United States,NJ,HOLMDEL,07733,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+171,d2a3d74a3e55caa5,United States,NC,Midway Park,28544,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+172,a2d863af8c2feed8,United States,GA,Waleska,30183,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+173,6dfcfc6afcc699cb,United States,NY,COLD SPRING HARBOR,11724,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+174,2a86031cbb68a6e1,United States,MN,Hawley ,56549,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+175,cde73a961791925b,United States,VA,Smithfield,23430-2673,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+176,2239fd9406f00933,United States,MO,Mooresville ,64664,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+177,d1da0f582abbdabc,United States,NJ,Stanhope,07874,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+178,b6409f3e6eb6dc2d,United States,IN,MERRILLVILLE,46410-3203,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+179,b9ee8a2200514dee,United States,MN,LITTLE FALLS,56345,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+180,ea838b7755057d2d,United States,TX,Montgomery,77316,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+181,155426e83deb73da,United States,FL,Winter Haven,33884-2264,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917
+182,eea28ddb19d61ffd,United States,GA,DAHLONEGA,30533,North America,North America,US,Domestic,USD,America/New_York,2025-09-25 09:39:09.269854,2025-09-25 09:39:09.269917

@@ -1,0 +1,11 @@
+pandas
+numpy
+minio
+python-dotenv
+pyarrow
+psycopg2-binary
+sqlalchemy
+requests
+streamlit
+plotly
+reportlab
